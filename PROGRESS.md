@@ -9,15 +9,15 @@
 
 | # | 任务 | 状态 | 产出物 | 完成日期 | 备注 |
 |---|------|------|--------|----------|------|
-| 0.1 | 创建项目目录结构 | ⬜ | 完整目录树 | | 参照 DESIGN.md §8 |
-| 0.2 | 创建 requirements.txt | ⬜ | requirements.txt | | |
-| 0.3 | 创建 config.yaml 配置文件 | ⬜ | config.yaml | | |
-| 0.4 | 实现 config.py 配置加载模块 | ⬜ | src/config.py | | 读取 YAML 配置 |
-| 0.5 | 实现 LLMProvider 抽象接口 | ⬜ | src/llm/base.py | | chat / generate / get_context_limit |
-| 0.6 | 实现 Ollama Provider | ⬜ | src/llm/providers/ollama.py | | 第一个 provider |
-| 0.7 | 实现 main.py 入口 | ⬜ | main.py | | 调通 LLM，打印回复 |
-| 0.8 | 编写 LLM 层单元测试 | ⬜ | tests/test_llm.py | | |
-| 0.9 | **Phase 0 验证** | ⬜ | | | `python main.py` 调通 LLM |
+| 0.1 | 创建项目目录结构 | ✅ | 完整目录树 | 2026-04-09 | 参照 DESIGN.md §8 |
+| 0.2 | 创建 requirements.txt | ✅ | requirements.txt | 2026-04-09 | |
+| 0.3 | 创建 config.yaml 配置文件 | ✅ | config.yaml | 2026-04-09 | |
+| 0.4 | 实现 config.py 配置加载模块 | ✅ | src/config.py | 2026-04-09 | 读取 YAML 配置 |
+| 0.5 | 实现 LLMProvider 抽象接口 | ✅ | src/llm/base.py | 2026-04-09 | chat / generate / get_context_limit |
+| 0.6 | 实现 Ollama Provider | ✅ | src/llm/providers/ollama.py | 2026-04-09 | 第一个 provider |
+| 0.7 | 实现 main.py 入口 | ✅ | main.py | 2026-04-09 | 调通 LLM，打印回复 |
+| 0.8 | 编写 LLM 层单元测试 | ✅ | tests/test_llm.py | 2026-04-09 | 7 个测试全部通过 |
+| 0.9 | **Phase 0 验证** | ✅ | | 2026-04-09 | `python main.py` 调通 LLM |
 
 **Phase 0 里程碑：应用能启动，能和 LLM 对话**
 
@@ -193,7 +193,7 @@
 
 | 阶段 | 总任务 | ✅ 已完成 | 🔵 进行中 | ⬜ 未开始 | 完成率 |
 |------|--------|----------|----------|---------|--------|
-| Phase 0 — 地基 | 9 | 0 | 0 | 9 | 0% |
+| Phase 0 — 地基 | 9 | 9 | 0 | 0 | 100% |
 | Phase 1 — 教材结构化 | 14 | 0 | 0 | 14 | 0% |
 | Phase 1.5 — 向量化 | 13 | 0 | 0 | 13 | 0% |
 | Phase 2 — 单课教学 | 13 | 0 | 0 | 13 | 0% |
@@ -203,7 +203,7 @@
 | Phase 6 — 错误追踪 | 8 | 0 | 0 | 8 | 0% |
 | Phase 7 — 动态调整 | 7 | 0 | 0 | 7 | 0% |
 | 额外 Provider | 4 | 0 | 0 | 4 | 0% |
-| **合计** | **96** | **0** | **0** | **96** | **0%** |
+| **合计** | **96** | **9** | **0** | **87** | **9%** |
 
 ---
 
@@ -212,3 +212,4 @@
 | 日期 | 更新内容 |
 |------|---------|
 | 2026-04-09 | 创建任务进度跟进表，初始版本 |
+| 2026-04-09 | Phase 0 全部完成（9/9），commit 6c20674 |
