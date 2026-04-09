@@ -4,16 +4,16 @@ app:
   database: "./data/coach.db"
 
 llm:
-  provider: "ollama"
+  provider: "ollama"            # ollama / openai / claude / custom
   model: "qwen3:8b"
   base_url: "http://localhost:11434"
-  api_key: ""
+  api_key: ""                   # ← 填入你的 API Key
   context_limit: 32000
 
   # fallback:
   #   provider: "claude"
   #   model: "claude-sonnet-4-20250514"
-  #   api_key: "sk-xxx"
+  #   api_key: ""
   #   context_limit: 200000
 
 embedding:

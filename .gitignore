@@ -33,9 +33,11 @@ models/
 Thumbs.db
 desktop.ini
 
-# Environment
+# Environment & Secrets
 .env
 *.env.local
+config.yaml
+!.gitignore
 
 # Logs
 *.log
