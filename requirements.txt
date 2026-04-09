@@ -1,0 +1,15 @@
+# Phase 0 - Foundation & LLM
+PyMuPDF>=1.25.0
+httpx>=0.27.0
+pyyaml>=6.0
+
+# Phase 1 - Textbook Processing
+rapidocr-onnxruntime>=1.4.0
+numpy>=1.24.0
+
+# Phase 1.5 - Retrieval (runtime)
+faiss-cpu>=1.9.0
+
+# LLM SDKs (install as needed)
+# anthropic>=0.40.0
+# openai>=1.50.0
